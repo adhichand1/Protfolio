@@ -1,0 +1,9 @@
+# Django portfolio, pre-rendered to static HTML at build time.
+# Netlify installs the Python dependencies from requirements.txt automatically.
+[build]
+  command = "python scripts/build_static.py dist"
+  publish = "dist"
+
+[build.environment]
+  # Django 6.0 requires Python 3.12+.
+  PYTHON_VERSION = "3.13"
