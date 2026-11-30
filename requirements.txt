@@ -1,6 +1,6 @@
 asgiref==3.11.1
 Django==6.0.6
+gunicorn==27.0.1
 pillow==12.3.0
 sqlparse==0.5.5
-gunicorn==23.0.0
-whitenoise==6.8.2
+whitenoise==6.12.0
