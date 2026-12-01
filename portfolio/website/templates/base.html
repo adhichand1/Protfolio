@@ -4,21 +4,89 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="{% block meta_description %}Adhichand A P — 4-year experienced Python &amp; Odoo Developer specializing in POS Salary EMI, Advance Payments, GCC VAT/ZATCA e-invoicing, Material Issue workflows, and Agentic AI for Odoo.{% endblock %}">
+
+    <!-- SEO Title -->
+    <title>{% block title %}Adhichand A P | Odoo Developer in Kerala | Python Backend Developer{% endblock %}</title>
+
+    <!-- SEO Description -->
+    <meta name="description" content="{% block meta_description %}Adhichand A P – Odoo Developer and Python Backend Developer from Kerala, India, with 4+ years of software development experience. Specializing in Odoo ERP customization, Python, Django, PostgreSQL, business automation, POS, Accounting and enterprise solutions.{% endblock %}">
+
+    <meta name="robots" content="index, follow">
+    <meta name="author" content="Adhichand A P">
     <meta name="theme-color" content="#081423">
-    <meta name="google-site-verification" content="GKA_QuTlWuPBbm4msk-Pdsag17X8SKZYzrZTVwdze6s" />
-    <title>{% block title %}Adhichand A P — Python &amp; Odoo Developer (4 Years){% endblock %}</title>
+
+    <!-- Google Search Console Verification -->
+    <meta name="google-site-verification" content="GKA_QuTlWuPBbm4msk-Pdsag17X8SKZYzrZTVwdze6s">
+
+    <!-- Open Graph SEO -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Adhichand A P | Odoo Developer & Python Backend Developer">
+    <meta property="og:description" content="Explore the portfolio of Adhichand A P, an Odoo and Python Developer specializing in ERP customization, Django, PostgreSQL and enterprise software.">
+    <meta property="og:site_name" content="Adhichand A P Portfolio">
+
+    <!-- Person Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Adhichand A P",
+        "alternateName": "Adhichand",
+        "url": "https://protfolio-lf9f.netlify.app/",
+        "jobTitle": "Odoo Developer and Python Backend Developer",
+        "address": {
+            "@type": "PostalAddress",
+            "addressRegion": "Kerala",
+            "addressCountry": "IN"
+        },
+        "sameAs": [
+            "https://www.linkedin.com/in/adhichand-in/",
+            "https://github.com/adhichand1"
+        ],
+        "knowsAbout": [
+            "Odoo ERP Development",
+            "Python Development",
+            "Django",
+            "PostgreSQL",
+            "ERP Customization",
+            "Business Automation",
+            "Odoo Accounting",
+            "Odoo POS",
+            "REST API Development"
+        ]
+    }
+    </script>
+
+    <!-- Website Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "Adhichand A P",
+        "alternateName": "Adhichand Portfolio",
+        "url": "https://protfolio-lf9f.netlify.app/"
+    }
+    </script>
+
+    <!-- Fonts and Styles -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@500;600&family=IBM+Plex+Sans:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
     <link rel="stylesheet" href="{% static 'css/style.css' %}?v={{ asset_v }}">
 </head>
+
 <body>
     <a class="skip-link" href="#main-content">Skip to content</a>
+
     {% include "partials/navbar.html" %}
+
     {% block content %}{% endblock %}
+
     {% include "partials/footer.html" %}
+
     <script src="{% static 'js/main.js' %}?v={{ asset_v }}" defer></script>
 </body>
 </html>
